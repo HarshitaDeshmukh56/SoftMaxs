@@ -6,6 +6,7 @@ import styled from "styled-components";
 ----------------------------*/
 const Wrap = styled.section`
   width: 100%;
+  margin-top: 0;
   padding: clamp(50px, 10vw, 80px) 0;
   background: #fdf4d7;
   font-family: "Inter", sans-serif;

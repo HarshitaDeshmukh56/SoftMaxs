@@ -30,7 +30,6 @@ const PageWrapper = styled.div`
 // Hero Background Image
 const BgImageSection = styled.section`
   width: 100%;
-  height: 360px;
   background-image: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=60");
   background-size: cover;
   background-position: center;

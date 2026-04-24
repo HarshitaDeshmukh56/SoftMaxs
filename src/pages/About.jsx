@@ -74,7 +74,6 @@ const Wrapper = styled.div`
 const Hero = styled.section`
   width: 100%;
   height: 420px;
-  margin-top: 70px;
   background-image: linear-gradient(
       to bottom,
       rgba(0, 12, 40, 0.4),

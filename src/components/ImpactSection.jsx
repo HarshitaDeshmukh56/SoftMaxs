@@ -15,7 +15,7 @@ const slideRight = keyframes`
 /* -------------------- SECTION WRAPPER ---------------------- */
 const Wrap = styled.section`
   width: 100%;
-  background: #faf4df;
+  background: #faf4df;c
   padding: clamp(60px, 10vw, 110px) 0;
   font-family: "Inter", sans-serif;
   overflow: hidden;
