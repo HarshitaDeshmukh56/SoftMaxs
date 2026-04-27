@@ -30,7 +30,7 @@ const Title = styled.h2`
 const Underline = styled.div`
   width: 80px;
   height: 4px;
-  background: #facc15;
+  background: #000080;
   border-radius: 5px;
   margin-left: clamp(0px, 10vw, 120px);
   margin-top: 10px;
@@ -61,7 +61,7 @@ const Arrows = styled.div`
   button {
     width: clamp(40px, 8vw, 48px);
     height: clamp(40px, 8vw, 48px);
-    background: #facc15;
+    background: #000080;
     border-radius: 50%;
     border: 3px solid #444;
     display: flex;
@@ -72,7 +72,7 @@ const Arrows = styled.div`
 
     &:hover {
       transform: translateY(-3px);
-      background: #ffdd33;
+      background: #000080;
     }
 
     svg {
@@ -180,7 +180,7 @@ const Role = styled.p`
 ------------------------------------------- */
 const IconLogo = styled.div`
   font-size: clamp(32px, 6vw, 42px);
-  color: #222;
+  color: #f1e7e7;
   opacity: 0.95;
 
   @media (max-width: 500px) {

@@ -17,7 +17,7 @@ import CounsulationForm from "../components/CounsulationForm";
 
 // ----------------- THEME COLORS -----------------
 const PRIMARY = "#0891b2";
-const ACCENT = "#f97316";
+const ACCENT = "#000080";
 const LIGHT_BG = "#f4faff";
 const SOFT_BG = "#fff7ed";
 
@@ -279,7 +279,7 @@ const SubmitBtn = styled.button`
   border-radius: 999px;
   border: none;
   background: ${ACCENT};
-  color: #111827;
+  color: #edf2fd;
   font-weight: 600;
   font-size: 0.9rem;
   cursor: pointer;
@@ -291,7 +291,7 @@ const SubmitBtn = styled.button`
   width: 100%;
 
   &:hover {
-    background: #ea580c;
+    background: #000080;
     transform: translateY(-1px);
     box-shadow: 0 12px 25px rgba(248, 113, 22, 0.3);
   }

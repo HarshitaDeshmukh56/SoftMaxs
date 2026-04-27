@@ -23,7 +23,7 @@ const PageWrapper = styled.div`
   width: 100%;
   min-height: 100vh;
   font-family: sans-serif;
-  color: #333;
+  color: #f9f1f1;
   background: #f9fafb;
 `;
 
@@ -42,8 +42,8 @@ const BgImageSection = styled.section`
 
 // Apply Button (Hero)
 const ApplyButton = styled.button`
-  background: #facc15;
-  color: black;
+  background: #000080;
+  color: #f9f9f1f1;
   padding: 14px 28px;
   border-radius: 100px;
   border: none;
@@ -55,7 +55,7 @@ const ApplyButton = styled.button`
   transition: 0.2s;
 
   &:hover {
-    background: #fbbf24;
+    background: #000080;
   }
 `;
 
@@ -63,7 +63,7 @@ const ApplyButton = styled.button`
 const YellowLine = styled.div`
   width: 6px;
   height: 40px;
-  background: #facc15;
+  background: #000080;
   border-radius: 4px;
 `;
 
@@ -134,7 +134,7 @@ const IconCircle = styled.div`
   width: 70px;
   height: 70px;
   border-radius: 50%;
-  background: #facc15;
+  background: #000080;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -253,8 +253,8 @@ const JobText = styled.p`
 `;
 
 const ApplyBtn = styled.button`
-  background: #facc15;
-  color: black;
+  background: #000080;
+  color: #f9f1f1;
   padding: 12px 24px;
   border-radius: 999px;
   border: none;
@@ -264,13 +264,13 @@ const ApplyBtn = styled.button`
   transition: 0.2s;
 
   &:hover {
-    background: #fbbf24;
+    background: #000080;
   }
 `;
 
 const ViewMoreBtn = styled.button`
-  background: #facc15;
-  color: black;
+  background: #000080;
+  color: white;
   padding: 12px 30px;
   border-radius: 999px;
   border: none;
@@ -363,7 +363,7 @@ const PTextArea = styled.textarea`
 const PSubmit = styled.button`
   width: 100%;
   padding: 12px;
-  background: #facc15;
+  background: #000080;
   border-radius: 100px;
   border: none;
   font-size: 16px;
@@ -371,7 +371,7 @@ const PSubmit = styled.button`
   cursor: pointer;
 
   &:hover {
-    background: #fbbf24;
+    background: #000080;
   }
 `;
 

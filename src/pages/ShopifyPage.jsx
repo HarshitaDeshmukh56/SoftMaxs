@@ -18,7 +18,7 @@ import CounsulationForm from "../components/CounsulationForm";
 
 // ----------------- THEME COLORS -----------------
 const PRIMARY = "#0077ff";
-const ACCENT = "#ffb400";
+const ACCENT = "#000080";
 const LIGHT_BG = "#f5f7ff";
 const SOFT_BG = "#fdf7e8";
 
@@ -203,6 +203,7 @@ const TextArea = styled.textarea`
 
 const SubmitBtn = styled.button`
   background: ${ACCENT};
+  color: white;
   padding: 12px;
   border-radius: 999px;
   border: none;

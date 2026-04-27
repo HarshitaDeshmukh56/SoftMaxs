@@ -152,7 +152,7 @@ const WhyPoint = styled.div`
 const Bullet = styled.div`
   width: 14px;
   height: 14px;
-  background: #facc15;
+  background: #000080;
   border-radius: 4px;
 `;
 
@@ -329,8 +329,8 @@ const CTAWrapper = styled.div`
 
 const CTAButton = styled(Link)`
   display: inline-block;
-  background: #facc15;
-  color: black;
+  background: #000080;
+  color: white;
   padding: 16px 36px;
   border-radius: 40px;
   font-size: 20px;

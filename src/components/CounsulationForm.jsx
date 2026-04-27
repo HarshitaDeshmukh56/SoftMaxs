@@ -34,11 +34,11 @@ const Container = styled.div`
    LEFT BOX
 ------------------------------------ */
 const LeftBox = styled.div`
-  background: #facc15;
+  background: #000080; 
   padding: clamp(35px, 6vw, 60px) clamp(30px, 4vw, 50px);
   width: clamp(280px, 28vw, 380px);
   border-radius: 14px;
-  color: #000;
+  color: #f4ebeb;
 
   @media (max-width: 950px) {
     width: 100%;
@@ -49,7 +49,7 @@ const Icon = styled.div`
   svg {
     width: clamp(55px, 7vw, 80px);
     height: clamp(55px, 7vw, 80px);
-    stroke: #000;
+    stroke: #f4ebed;
     stroke-width: 2.4;
     fill: none;
   }
@@ -133,7 +133,7 @@ const TextArea = styled.textarea`
 const Button = styled.button`
   margin-top: 18px;
   padding: clamp(12px, 2vw, 15px) clamp(20px, 3vw, 28px);
-  background: #facc15;
+  background: #000080 
   border-radius: 50px;
   border: none;
   display: inline-flex;
@@ -229,7 +229,7 @@ Message: ${form.message}
           icon: "success",
           title: "Message Sent!",
           text: "We will contact you shortly.",
-          confirmButtonColor: "#facc15",
+          confirmButtonColor: "#000080",
         });
 
         setForm({

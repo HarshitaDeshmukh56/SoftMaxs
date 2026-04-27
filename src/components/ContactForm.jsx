@@ -74,7 +74,8 @@ const SubmitBtn = styled.button`
   margin-top: 22px;
   padding: 12px 32px;
   border-radius: 30px;
-  background: #facc15;
+  background: #000080;
+  color: white;
   cursor: pointer;
 `;
 
@@ -184,6 +185,7 @@ export default function Contact() {
 
           </form>
         </FormBox>
+
       </Container>
     </Page>
   );

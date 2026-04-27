@@ -121,11 +121,11 @@ const Desc = styled.p`
 const CTA = styled.button`
   margin-top: 26px;
   padding: clamp(10px, 2vw, 14px) clamp(22px, 4vw, 34px);
-  background: #facc15;
+  background: #000080;
   border: none;
   font-weight: 700;
   font-size: clamp(14px, 3.1vw, 17px);
-  color: #111;
+  color: #faf5f5;
   border-radius: 999px;
   cursor: pointer;
   transition: 0.25s;

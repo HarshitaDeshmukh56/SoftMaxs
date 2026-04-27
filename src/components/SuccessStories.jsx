@@ -157,8 +157,8 @@ const BulletList = styled.ul`
 
 const Button = styled.button`
   padding: 12px 28px;
-  background: #facc15;
-  color: #111;
+  background: #000080;
+  color: #fdf9f9;
   font-size: clamp(15px, 2.3vw, 17px);
   border-radius: 999px;
   border: none;
@@ -171,7 +171,7 @@ const Button = styled.button`
   width: fit-content;
 
   &:hover {
-    background: #ffdd36;
+    background: #000080;
     transform: translateY(-3px);
   }
 `;
@@ -219,7 +219,7 @@ const Arrows = styled.div`
 
     &:hover {
       background: #fef3c7;
-      border-color: #facc15;
+      border-color: #000080;
       transform: translateY(-2px);
     }
   }
@@ -254,12 +254,12 @@ const Dot = styled.button`
 const BottomBar = styled.div`
   width: 88%;
   margin: 40px auto 0 auto;
-  background: #facc15;
+  background: #000080;
   padding: 16px 28px;
   border-radius: 10px;
   font-weight: 700;
   font-size: clamp(15px, 2.5vw, 18px);
-  color: #111;
+  color: #f8f2f2;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -267,7 +267,7 @@ const BottomBar = styled.div`
   cursor: pointer;
 
   &:hover {
-    background: #ffdd32;
+    background: #000080;
   }
 `;
 

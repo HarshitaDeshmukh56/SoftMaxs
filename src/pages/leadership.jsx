@@ -246,7 +246,7 @@ const CTAWrapper = styled.div`
 
 const CTAButton = styled(Link)`
   display: inline-block;
-  background: #facc15;
+  background: #000080;
   padding: 16px 38px;
   border: none;
   font-size: 20px;
@@ -254,7 +254,7 @@ const CTAButton = styled(Link)`
   border-radius: 40px;
   margin-top: 25px;
   cursor: pointer;
-  color: #000;
+  color: #fbf6f6;
   text-decoration: none;
 
   &:hover {

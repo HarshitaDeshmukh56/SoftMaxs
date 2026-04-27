@@ -76,7 +76,7 @@ const Title = styled.h4`
     content: "";
     width: 45px;
     height: 3px;
-    background: #facc15;
+    background: #000080;
     position: absolute;
     bottom: 0;
     left: 0;
@@ -117,7 +117,7 @@ const Socials = styled.div`
     transition: 0.25s ease;
 
     &:hover {
-      background: #facc15;
+      background: #000080;
       color: #111;
       transform: translateY(-3px);
     }

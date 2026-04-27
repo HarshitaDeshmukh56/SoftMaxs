@@ -148,7 +148,7 @@ const YellowLine = styled.span`
   width: 6px;
   height: 26px;
   border-radius: 8px;
-  background: #facc15;
+  background: #000080;
 `;
 
 const Paragraph = styled.p`
@@ -186,7 +186,7 @@ const Highlight = styled.span`
 const SideCard = styled.aside`
   background: #fffaf0;
   border-radius: 18px;
-  border: 1px solid #facc15;
+  border: 1px solid #000080;
   padding: 28px 24px;
   box-shadow: 0 6px 20px rgba(250, 204, 21, 0.15);
 

@@ -133,8 +133,8 @@ const CardDesc = styled.p`
 `;
 
 const BottomBar = styled.div`
-  background: #facc15;
-  color: #111;
+  background: #000080;
+  color: #fcf9f9;
   margin: clamp(30px, 5vw, 50px) auto 0;
   max-width: 900px;
   padding: clamp(12px, 2.5vw, 18px);
@@ -148,7 +148,7 @@ const BottomBar = styled.div`
   transition: 0.25s;
 
   &:hover {
-    background: #ffdd3d;
+    background: #000080;
   }
 
   img {
